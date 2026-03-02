@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="home.css">
+    <script src="home.js"></script>
+</head>
+<body>
+    <div class="header">
+       <div class="nav">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjJcjj-V7_mbWk0zfqgyt_Q0DMS2KBUuiu_g&s" alt="">
+        <a href="home.html">home</a>
+        <a href="product.html">Product</a>
+        <a href="about.html">about</a>
+        <a href="cont.html">contact</a>
+        <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="search product">
+        <i class="fas fa-search"></i>
+       </div>
+       </div>
+    </div>
+    <div class="mainpage">
+        <div class="text">
+            <h1>Mobile Store</h1>
+            <p>Smart Range of Collection</p><br>
+            <button>Shop Now</button>
+        </div>
+        <img src="https://5.imimg.com/data5/SELLER/Default/2023/4/303181964/DI/XK/IF/160986150/71avqd3vzql-sl1500-1--500x500.jpg" alt="">
+    </div>
+    <div class="content">
+        <div class="main">
+          <h1>Latest Product</h1>
+          <h5>See Our Product</h5>
+            <p>The are many variations of products</p>
+        </div>
+        <div class="wrapper">
+        <div class="product-container" id="product-list">
+            <div class="product" data-name="Samsung">
+                <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQfZe1X2tdvjattyhPLLY-W_Bpj1O7DNZA3DbtaAiAw-mYfLM5agD-BakiapLQgrgmU1nCQvAZI8jXgyJcw2mrFYXyHIRBak0WFJ_f7HikRIQySSrnJ6HeB1A" class="product-img" alt="product"></a><hr>
+                <div class="product-info">
+                <h3 class="product-title">Samsung Galaxy M05 <br>64GB Mint Green</h3>
+                <p class="product_price">₹9,000</p>
+                <a class="add-to-cart" onclick="addToCart(this.parentElement.parentElement)">Add to cart</a>
+            </div>
+         </div>
+          <div class="product" data-name="redmi">
+                <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRq8muImmzhY_34CfRxlzq4DEGP7cDQnYKjOtdtjlBIfjqQrpiZHOfXU5A-pwVsZetKHrPxbqSauaygEk__Mpi19xVWdug61aoFkN1MNhe73QrFTavepxhD" class="product-img" alt="product"></a><hr>
+                <div class="product-info">
+                <h2 class="product-title">Redmi A4 5G</h2><br>
+                <p class="product-price">₹9,000</p>
+                <a class="add-to-cart" onclick="addToCart(this.parentElement.parentElement)">Add to cart</a>
+            </div>
+         </div>
+          <div class="product" data-name="pocox7">
+                <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSBmwWheCuZbTNQtmiS44Yr4bKNS6LJ_lReBlGElpUlFXG0lvaGv9oz5l9iWVhsdvWRLFyrLhQnUqI34P_d67bjGNxD2yom" class="product-img" alt="product"></a><hr>
+                <div class="product-info">
+                <h3 class="product-title">POCO X7 5G</h3><br>
+                <p class="product-price">₹20,000</p>
+                <a class="add-to-cart" onclick="addToCart(this.parentElement.parentElement)">Add to cart</a>
+            </div>
+         </div><br>
+         <div class="product" data-name="vivov50">
+                <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSDtFXepoLeHqsNH25FT6dZROOpoPBRgj9-ROc8Sus9CB25lIgBS_rdPAAFOFf-RLa9sub1oeJmuNU4KXQonmhbmcw5xiP67eGciiK45OpYm4P199ufZA3d" class="product-img" alt="product"></a><hr>
+                <div class="product-info">
+                <h3 class="product-title">Vivo V50 5G</h3><br>
+                <p class="product-price">₹34,000</p>
+                <a class="add-to-cart" onclick="addToCart(this.parentElement.parentElement)">Add to cart</a>
+            </div>
+         </div>
+         <div class="product" data-name="lavabold">
+                <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSzK0j5tf1L6ufvE-2VRXY5HDYWtqQYw329kTPiw3sCZKk8H3NPMGelsu5gXMn306fVP3bHMUbY0Hf4C2k1_PPSpmP1l4-Nj-tQ5ki0x_VJV4NwTNgZy7kf" class="product-img" alt="product"></a><hr>
+                <div class="product-info">
+                <h3 class="product-title">Lava Bold 5G</h3><br>
+                <p class="product-price">₹12,000</p>
+                <a class="add-to-cart" onclick="addToCart(this.parentElement.parentElement)">Add to cart</a>
+            </div>
+         </div>
+        <div class="product" data-name="oppo f29">
+                <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTZ5Tsw89TaJ7nU4J-Pdmc8a5K1o1LDNjgxneXpbcv74UAWK8xdAMGMg_4_x5ErHolF8bR4UUIvWovDOfk5NndblwZ0pCbgzeXwcxnEeKUrIWa0wjZYH7CN" class="product-img" alt="product"><hr>
+                <div class="product-info">
+                <h3 class="product-title">Oppo F29 5G</h3><br>
+                <p class="product-price">₹23,999</p>
+                <a class="add-to-cart" onclick="addToCart(this.parentElement.parentElement)">Add to cart</a>
+            </div>
+         </div>
+         </div>
+         </div>
+    </div><hr>
+    <div class="section">
+        <div class="part">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjJcjj-V7_mbWk0zfqgyt_Q0DMS2KBUuiu_g&s" alt="">
+        </div>
+        <div class="part">
+            <h3>Quick Links</h3>
+            <a href="home.html">Home</a><br>
+            <a href="product.html">Product</a><br>
+            <a href="about.html">About</a><br>
+            <a href="cont.html">Contact</a>
+        </div>
+        <div class="part">
+            <h3>Contact</h3>
+            <p>Address:3f/2 arumugam street,<br>chennai, chennai-600 020</p>
+            <p>Phone:7010863322</p>
+            <p>Email:info@dream.com</p>
+        </div>
+        <div class="part">
+            <a href="privacy.html"><p>Privacy Policy</p></a>
+            <a href="shipping.html"><p>Shipping Policy</p></a>
+            <a href="term.html"><p>Terms Of Service</p></a>
+    </div>
+    </div><hr>
+    <div class="footer">
+        <div class="content">&#169 2025 All right reserved mobileworld.com</div>
+    </div><hr>
+</body>
+</html>
